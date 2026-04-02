@@ -9,8 +9,8 @@ The goal of this project is to build a real-world Inventory Management System fr
 - [x] Database Connection (MongoDB & Mongoose)
 - [x] Product Model & Schema
 - [x] Product CRUD Routes (Create, Read, Update, Delete)
-- [ ] User Authentication (JWT & Bcrypt) - **Coming Next**
-- [ ] Role-Based Access Control (Admin vs. Staff)
+- [x] User Authentication (JWT & Bcrypt) - **Coming Next**
+- [x] Role-Based Access Control (Admin vs. Staff)
 - [ ] Advanced Querying & Filtering
 
 ## Tech Stack
